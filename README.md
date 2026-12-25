@@ -404,4 +404,4 @@ public deployments as write-anyone demo sandboxes.
 - Fonts: Plus Jakarta Sans, Inter and JetBrains Mono via Google Fonts (SIL Open Font License).
 - Open-source dependencies retain their own licenses (Spring Boot, Flyway, PostgreSQL JDBC, Apache Commons CSV,
   React, React Router, Recharts, Vite, Vitest, Testing Library).
-- Code in this repository is provided as a portfolio demonstration under the MIT License.
+- Code in this repository is source-available under the **PolyForm Noncommercial License 1.0.0** (see `LICENSE` and `COMMERCIAL.md`); commercial use requires a separate written license.
