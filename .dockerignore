@@ -1,0 +1,13 @@
+.git
+.gitignore
+**/node_modules
+frontend/dist
+backend/target
+.env
+.env.*
+!.env.example
+*.log
+README.md
+BUILD_BRIEF.md
+render.yaml
+docker-compose.yml

@@ -1,0 +1,39 @@
+databases:
+  - name: data-canvas-db
+    databaseName: data_canvas
+    user: data_canvas
+    plan: free
+    postgresMajorVersion: "16"
+
+services:
+  - type: web
+    name: data-canvas
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /actuator/health
+    plan: free
+    envVars:
+      - key: DB_HOST
+        fromDatabase:
+          name: data-canvas-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: data-canvas-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: data-canvas-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: data-canvas-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: data-canvas-db
+          property: password
+      - key: SEED_ENABLED
+        value: "true"
+      - key: JAVA_OPTS
+        value: "-XX:MaxRAMPercentage=75"

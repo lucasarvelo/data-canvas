@@ -1,0 +1,64 @@
+province,municipality,population,companies,fuel_stations,avg_diesel,avg_petrol,opportunity_score
+Madrid,Madrid,3300000,214000,410,1.42,1.53,98.0
+Madrid,Móstoles,210000,9800,24,1.49,1.63,48.8
+Madrid,Alcalá de Henares,198000,11200,26,1.56,1.68,46.6
+Madrid,Getafe,185000,12800,22,1.63,1.78,44.6
+Barcelona,Barcelona,1630000,148000,255,1.47,1.6,98.0
+Barcelona,L'Hospitalet de Llobregat,265000,15400,31,1.54,1.65,53.2
+Barcelona,Badalona,223000,12100,28,1.61,1.75,48.1
+Barcelona,Sabadell,216000,13200,25,1.45,1.57,45.8
+Valencia,València,790000,61200,118,1.52,1.67,75.8
+Valencia,Torrent,85000,4300,11,1.59,1.72,45.8
+Valencia,Paterna,71000,5200,9,1.43,1.54,43.3
+Valencia,Gandia,76000,3900,10,1.5,1.64,39.9
+Sevilla,Sevilla,690000,48300,102,1.57,1.69,68.3
+Sevilla,Dos Hermanas,138000,6400,18,1.64,1.79,48.2
+Sevilla,Alcalá de Guadaíra,76000,4100,12,1.48,1.61,43.5
+Sevilla,Utrera,51000,2600,9,1.55,1.66,39.6
+Zaragoza,Zaragoza,675000,44100,96,1.62,1.76,66.5
+Zaragoza,Calatayud,20000,1100,6,1.46,1.58,32.8
+Zaragoza,Utebo,19000,1300,5,1.53,1.68,42.0
+Zaragoza,Ejea de los Caballeros,17000,900,5,1.6,1.73,39.0
+Málaga,Málaga,580000,39700,88,1.44,1.55,63.7
+Málaga,Marbella,150000,11200,24,1.51,1.65,40.5
+Málaga,Mijas,89000,4800,14,1.58,1.7,45.4
+Málaga,Vélez-Málaga,84000,4400,12,1.42,1.57,42.3
+Murcia,Murcia,465000,29800,74,1.49,1.62,57.7
+Murcia,Cartagena,215000,12800,32,1.56,1.67,42.8
+Murcia,Lorca,96000,5100,15,1.63,1.77,46.4
+Murcia,Molina de Segura,75000,4600,11,1.47,1.59,43.1
+Bizkaia,Bilbao,345000,28600,58,1.54,1.69,56.4
+Bizkaia,Barakaldo,100000,6200,15,1.61,1.74,38.6
+Bizkaia,Getxo,77000,5100,9,1.45,1.56,46.9
+Bizkaia,Durango,30000,2100,6,1.52,1.66,41.9
+Valladolid,Valladolid,295000,19200,44,1.59,1.71,51.4
+Valladolid,Medina del Campo,20000,1300,6,1.43,1.58,35.7
+Valladolid,Laguna de Duero,22000,1200,4,1.5,1.63,32.9
+Alicante,Alicante,340000,24100,56,1.57,1.68,58.1
+Alicante,Elche,235000,15200,34,1.64,1.78,49.2
+Alicante,Torrevieja,85000,4700,13,1.48,1.6,39.0
+Alicante,Benidorm,70000,5300,11,1.55,1.7,36.4
+A Coruña,A Coruña,247000,17900,39,1.62,1.75,54.4
+A Coruña,Santiago de Compostela,98000,7100,19,1.46,1.57,44.0
+A Coruña,Ferrol,65000,3800,11,1.53,1.67,39.0
+A Coruña,Narón,39000,1900,7,1.6,1.72,34.9
+Granada,Granada,230000,15600,36,1.44,1.59,53.6
+Granada,Motril,58000,3100,10,1.51,1.64,42.0
+Granada,Almuñécar,27000,1700,6,1.58,1.69,38.1
+Granada,Baza,20000,1100,4,1.42,1.56,34.9
+Tarragona,Tarragona,138000,10200,24,1.49,1.61,50.3
+Tarragona,Reus,107000,7300,18,1.56,1.71,45.6
+Tarragona,Tortosa,33000,1900,6,1.63,1.76,39.0
+Tarragona,Valls,24000,1400,5,1.47,1.58,35.8
+Asturias,Oviedo,220000,14500,34,1.54,1.68,42.4
+Asturias,Gijón,271000,16800,41,1.61,1.73,53.3
+Asturias,Avilés,78000,4600,13,1.45,1.6,41.7
+Asturias,Langreo,39000,1900,7,1.52,1.65,37.0
+Toledo,Toledo,85000,5600,14,1.59,1.7,36.7
+Toledo,Talavera de la Reina,84000,4500,13,1.43,1.57,45.2
+Toledo,Illescas,30000,2900,5,1.5,1.62,40.9
+Toledo,Seseña,28000,1700,5,1.57,1.72,37.4
+Palmas,Las Palmas de Gran Canaria,380000,22900,52,1.64,1.77,50.2
+Palmas,Telde,102000,5100,15,1.48,1.59,46.4
+Palmas,Arrecife,63000,3900,11,1.55,1.69,42.5
+Palmas,Puerto del Rosario,41000,2400,7,1.62,1.74,38.7
